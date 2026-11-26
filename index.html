@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f1115" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Націнка" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231b202b%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230f1115%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22accentGrad%22%20x1%3D%220%22%20y1%3D%221%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2322c55e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%233b82f6%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22120%22%20fill%3D%22url%28%23bgGrad%29%22/%3E%3Crect%20x%3D%2228%22%20y%3D%2228%22%20width%3D%22456%22%20height%3D%22456%22%20rx%3D%2296%22%20fill%3D%22none%22%20stroke%3D%22url%28%23accentGrad%29%22%20stroke-width%3D%2210%22%20opacity%3D%220.85%22/%3E%3Ccircle%20cx%3D%22176%22%20cy%3D%22176%22%20r%3D%2244%22%20fill%3D%22none%22%20stroke%3D%22%2322c55e%22%20stroke-width%3D%2226%22/%3E%3Ccircle%20cx%3D%22336%22%20cy%3D%22336%22%20r%3D%2244%22%20fill%3D%22none%22%20stroke%3D%22%23f59e0b%22%20stroke-width%3D%2226%22/%3E%3Cline%20x1%3D%22152%22%20y1%3D%22360%22%20x2%3D%22360%22%20y2%3D%22152%22%20stroke%3D%22url%28%23accentGrad%29%22%20stroke-width%3D%2230%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M312%20132%20L380%20132%20L380%20200%22%20fill%3D%22none%22%20stroke%3D%22%233b82f6%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22bgGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231b202b%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230f1115%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22accentGrad%22%20x1%3D%220%22%20y1%3D%221%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2322c55e%22/%3E%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%233b82f6%22/%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23f59e0b%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22120%22%20fill%3D%22url%28%23bgGrad%29%22/%3E%3Crect%20x%3D%2228%22%20y%3D%2228%22%20width%3D%22456%22%20height%3D%22456%22%20rx%3D%2296%22%20fill%3D%22none%22%20stroke%3D%22url%28%23accentGrad%29%22%20stroke-width%3D%2210%22%20opacity%3D%220.85%22/%3E%3Ccircle%20cx%3D%22176%22%20cy%3D%22176%22%20r%3D%2244%22%20fill%3D%22none%22%20stroke%3D%22%2322c55e%22%20stroke-width%3D%2226%22/%3E%3Ccircle%20cx%3D%22336%22%20cy%3D%22336%22%20r%3D%2244%22%20fill%3D%22none%22%20stroke%3D%22%23f59e0b%22%20stroke-width%3D%2226%22/%3E%3Cline%20x1%3D%22152%22%20y1%3D%22360%22%20x2%3D%22360%22%20y2%3D%22152%22%20stroke%3D%22url%28%23accentGrad%29%22%20stroke-width%3D%2230%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M312%20132%20L380%20132%20L380%20200%22%20fill%3D%22none%22%20stroke%3D%22%233b82f6%22%20stroke-width%3D%2224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E" />
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D0%BD%D0%B0%D1%86%D1%96%D0%BD%D0%BA%D0%B8%22%2C%22short_name%22%3A%22%D0%9D%D0%B0%D1%86%D1%96%D0%BD%D0%BA%D0%B0%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230f1115%22%2C%22theme_color%22%3A%22%230f1115%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage/svg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A//www.w3.org/2000/svg%2522%2520viewBox%253D%25220%25200%2520512%2520512%2522%253E%253Cdefs%253E%253ClinearGradient%2520id%253D%2522bgGrad%2522%2520x1%253D%25220%2522%2520y1%253D%25220%2522%2520x2%253D%25221%2522%2520y2%253D%25221%2522%253E%253Cstop%2520offset%253D%25220%2525%2522%2520stop-color%253D%2522%25231b202b%2522/%253E%253Cstop%2520offset%253D%2522100%2525%2522%2520stop-color%253D%2522%25230f1115%2522/%253E%253C/linearGradient%253E%253ClinearGradient%2520id%253D%2522accentGrad%2522%2520x1%253D%25220%2522%2520y1%253D%25221%2522%2520x2%253D%25221%2522%2520y2%253D%25220%2522%253E%253Cstop%2520offset%253D%25220%2525%2522%2520stop-color%253D%2522%252322c55e%2522/%253E%253Cstop%2520offset%253D%252255%2525%2522%2520stop-color%253D%2522%25233b82f6%2522/%253E%253Cstop%2520offset%253D%2522100%2525%2522%2520stop-color%253D%2522%2523f59e0b%2522/%253E%253C/linearGradient%253E%253C/defs%253E%253Crect%2520width%253D%2522512%2522%2520height%253D%2522512%2522%2520rx%253D%2522120%2522%2520fill%253D%2522url%2528%2523bgGrad%2529%2522/%253E%253Crect%2520x%253D%252228%2522%2520y%253D%252228%2522%2520width%253D%2522456%2522%2520height%253D%2522456%2522%2520rx%253D%252296%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522url%2528%2523accentGrad%2529%2522%2520stroke-width%253D%252210%2522%2520opacity%253D%25220.85%2522/%253E%253Ccircle%2520cx%253D%2522176%2522%2520cy%253D%2522176%2522%2520r%253D%252244%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%252322c55e%2522%2520stroke-width%253D%252226%2522/%253E%253Ccircle%2520cx%253D%2522336%2522%2520cy%253D%2522336%2522%2520r%253D%252244%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523f59e0b%2522%2520stroke-width%253D%252226%2522/%253E%253Cline%2520x1%253D%2522152%2522%2520y1%253D%2522360%2522%2520x2%253D%2522360%2522%2520y2%253D%2522152%2522%2520stroke%253D%2522url%2528%2523accentGrad%2529%2522%2520stroke-width%253D%252230%2522%2520stroke-linecap%253D%2522round%2522/%253E%253Cpath%2520d%253D%2522M312%2520132%2520L380%2520132%2520L380%2520200%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%25233b82f6%2522%2520stroke-width%253D%252224%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522/%253E%253C/svg%253E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image/svg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D" />
+
+  <title>Калькулятор націнки v24</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --card-2: #1e232d;
+      --text: #f3f5f8;
+      --muted: #9aa3b2;
+      --border: #2a303c;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --purple: #a855f7;
+      --purple-soft: rgba(168, 85, 247, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .app {
+      max-width: 520px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .header {
+      padding: 4px 2px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .field-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .field-label {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .num-input {
+      width: 148px;
+      height: 44px;
+      padding: 0 12px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--card-2);
+      color: var(--text);
+      font-size: 18px;
+      font-weight: 700;
+      text-align: right;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .num-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .slider-wrap {
+      margin-top: 4px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+      height: 24px;
+      margin: 0;
+    }
+
+    .slider-scale {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .switch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .switch-title {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .switch-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 50px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider-toggle {
+      position: absolute;
+      inset: 0;
+      background-color: #363d4d;
+      transition: 0.2s;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .slider-toggle:before {
+      position: absolute;
+      content: "";
+      height: 22px;
+      width: 22px;
+      left: 3px;
+      bottom: 3px;
+      background-color: #ffffff;
+      transition: 0.2s;
+      border-radius: 50%;
+    }
+
+    input:checked + .slider-toggle {
+      background-color: var(--accent);
+    }
+
+    input:checked + .slider-toggle:before {
+      transform: translateX(22px);
+    }
+
+    .ads-controls {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: none;
+    }
+
+    .ads-controls.active {
+      display: block;
+    }
+
+    .ads-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .ads-input {
+      width: 120px;
+      height: 38px;
+      padding: 0 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+      color: var(--text);
+      font-size: 15px;
+      font-weight: 600;
+      text-align: right;
+      outline: none;
+    }
+
+    .ads-input:focus {
+      border-color: var(--accent);
+    }
+
+    .result-card {
+      background: linear-gradient(180deg, rgba(34, 197, 94, 0.11), rgba(23, 26, 33, 0.98));
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      border-radius: 18px;
+      padding: 18px;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .result-card.tier-base {
+      background: linear-gradient(180deg, rgba(34, 197, 94, 0.11), rgba(23, 26, 33, 0.98));
+      border-color: rgba(34, 197, 94, 0.35);
+    }
+
+    .result-card.tier-mid {
+      background: linear-gradient(180deg, rgba(59, 130, 246, 0.12), rgba(23, 26, 33, 0.98));
+      border-color: rgba(59, 130, 246, 0.35);
+    }
+
+    .result-card.tier-premium {
+      background: linear-gradient(180deg, rgba(168, 85, 247, 0.12), rgba(23, 26, 33, 0.98));
+      border-color: rgba(168, 85, 247, 0.35);
+    }
+
+    .result-card.tier-vip {
+      background: linear-gradient(180deg, rgba(245, 158, 11, 0.13), rgba(23, 26, 33, 0.98));
+      border-color: rgba(245, 158, 11, 0.38);
+    }
+
+    .result-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .result-caption {
+      font-size: 13px;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    .result-caption.tier-base {
+      color: #86efac;
+    }
+
+    .result-caption.tier-mid {
+      color: #93c5fd;
+    }
+
+    .result-caption.tier-premium {
+      color: #d8b4fe;
+    }
+
+    .result-caption.tier-vip {
+      color: #fcd34d;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--green-soft);
+      color: #86efac;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .badge.tier-base {
+      background: var(--green-soft);
+      color: #86efac;
+    }
+
+    .badge.tier-mid {
+      background: var(--accent-soft);
+      color: #93c5fd;
+    }
+
+    .badge.tier-premium {
+      background: var(--purple-soft);
+      color: #d8b4fe;
+    }
+
+    .badge.tier-vip {
+      background: var(--amber-soft);
+      color: #fcd34d;
+    }
+
+    .main-price {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 6px;
+      transition: color 0.2s ease;
+    }
+
+    .main-price.tier-base,
+    .showcase-line.tier-base,
+    .showcase-line.tier-base strong {
+      color: #86efac;
+    }
+
+    .main-price.tier-mid,
+    .showcase-line.tier-mid,
+    .showcase-line.tier-mid strong {
+      color: #93c5fd;
+    }
+
+    .main-price.tier-premium,
+    .showcase-line.tier-premium,
+    .showcase-line.tier-premium strong {
+      color: #d8b4fe;
+    }
+
+    .main-price.tier-vip,
+    .showcase-line.tier-vip,
+    .showcase-line.tier-vip strong {
+      color: #fcd34d;
+    }
+
+    .showcase-line {
+      font-size: 15px;
+      color: #cbd5e1;
+      margin-bottom: 0;
+      transition: color 0.2s ease;
+    }
+
+    .showcase-line strong {
+      color: var(--text);
+      font-size: 17px;
+    }
+
+    /* Об'єднані картки */
+    .merged-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .merged-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .merged-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.25;
+      text-align: center;
+    }
+
+    .merged-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .merged-val {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--text);
+      transition: color 0.2s ease;
+    }
+
+    .merged-val.sale-fixed {
+      color: #93c5fd;
+    }
+
+    .merged-val.profit {
+      color: var(--green);
+    }
+
+    .merged-val.warn {
+      color: var(--amber);
+    }
+
+    .margin-box {
+      grid-column: 1 / -1;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .margin-label {
+      font-size: 14px;
+      color: var(--text);
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .margin-val {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: #ffffff;
+    }
+
+    .breakdown-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .breakdown-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .breakdown-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 14px;
+      color: #cbd5e1;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(42, 48, 60, 0.55);
+    }
+
+    .breakdown-row:last-child,
+    .breakdown-row.no-border {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .breakdown-row span:last-child {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .breakdown-row .level-bracket,
+    .level-bracket {
+      font-weight: 700;
+      transition: color 0.2s ease;
+    }
+
+    .breakdown-row .level-bracket.tier-base,
+    .level-bracket.tier-base {
+      color: #22c55e;
+    }
+
+    .breakdown-row .level-bracket.tier-mid,
+    .level-bracket.tier-mid {
+      color: #3b82f6;
+    }
+
+    .breakdown-row .level-bracket.tier-premium,
+    .level-bracket.tier-premium {
+      color: #a855f7;
+    }
+
+    .breakdown-row .level-bracket.tier-vip,
+    .level-bracket.tier-vip {
+      color: #f59e0b;
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <h1>Калькулятор націнки</h1>
+    </div>
+
+    <div class="card">
+      <div class="field-top">
+        <label class="field-label" for="costInput">Ціна постачальника</label>
+        <input
+          id="costInput"
+          class="num-input"
+          type="number"
+          inputmode="numeric"
+          min="0"
+          step="1"
+          placeholder=""
+          aria-label="Ціна постачальника"
+        />
+      </div>
+
+      <div class="slider-wrap">
+        <input id="costSlider" type="range" min="0" max="10000" step="50" value="0" />
+        <div class="slider-scale">
+          <span>0</span>
+          <span>2 500</span>
+          <span>5 000</span>
+          <span>10 000+</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="switch-row">
+        <div class="switch-title">Реклама</div>
+        <label class="switch">
+          <input id="adsToggle" type="checkbox" />
+          <span class="slider-toggle"></span>
+        </label>
+      </div>
+
+      <div id="adsControls" class="ads-controls">
+        <div class="ads-top">
+          <label class="field-label" for="adsInput">Вартість</label>
+          <input
+            id="adsInput"
+            class="ads-input"
+            type="number"
+            inputmode="numeric"
+            min="0"
+            step="10"
+            value="150"
+          />
+        </div>
+        <input id="adsSlider" type="range" min="0" max="1000" step="10" value="150" />
+      </div>
+    </div>
+
+    <div id="resultCard" class="result-card tier-base">
+      <div class="result-head">
+        <span id="recommendedCaption" class="result-caption tier-base">Рекомендована ціна продажу</span>
+        <span id="categoryBadge" class="badge tier-base">Базовий</span>
+      </div>
+
+      <div id="salePriceHero" class="main-price tier-base">0</div>
+      <div id="showcasePrice" class="showcase-line tier-base">Ціна для вітрини: <strong>0</strong></div>
+    </div>
+
+    <div class="merged-grid">
+      <div class="merged-card">
+        <div class="merged-title">Прибуток</div>
+        <div class="merged-bottom">
+          <div id="netProfitVal" class="merged-val profit">0</div>
+          <div id="markupPctVal" class="merged-val">0,0%</div>
+        </div>
+      </div>
+
+      <div class="merged-card">
+        <div class="merged-title">Ціна продажу</div>
+        <div class="merged-bottom">
+          <div id="salePriceVal" class="merged-val sale-fixed">0</div>
+          <div id="fullMarkupPctVal" class="merged-val">0,0%</div>
+        </div>
+      </div>
+
+      <div class="margin-box">
+        <div class="margin-label">Маржинальність чека</div>
+        <div id="marginPctSquare" class="margin-val">0,0%</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="breakdown-title">Ціноутворення</div>
+      <div class="breakdown-list">
+        <div class="breakdown-row">
+          <span>Ціна постачальника</span>
+          <span id="bdCost">0</span>
+        </div>
+        <div class="breakdown-row">
+          <span>Націнка <span id="bdLevelBracket" class="level-bracket tier-base">(Базовий)</span></span>
+          <span id="bdMarkupVal">0</span>
+        </div>
+        <div class="breakdown-row">
+          <span>Витрати на рекламу</span>
+          <span id="bdAds">0</span>
+        </div>
+        <div class="breakdown-row">
+          <span>Ціна клієнта</span>
+          <span id="bdClientPrice">0</span>
+        </div>
+        <div class="breakdown-row no-border">
+          <span>Ціна вітрини</span>
+          <span id="bdShowcasePrice">0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DELIVERY = 150;
+    const RATE_MIN = 0.15;
+    const RATE_MAX = 0.85;
+    const RATE_SCALE = 900.0;
+
+    const costInput = document.getElementById("costInput");
+    const costSlider = document.getElementById("costSlider");
+    const adsToggle = document.getElementById("adsToggle");
+    const adsControls = document.getElementById("adsControls");
+    const adsInput = document.getElementById("adsInput");
+    const adsSlider = document.getElementById("adsSlider");
+
+    const resultCardEl = document.getElementById("resultCard");
+    const recommendedCaptionEl = document.getElementById("recommendedCaption");
+    const salePriceHeroEl = document.getElementById("salePriceHero");
+    const showcasePriceEl = document.getElementById("showcasePrice");
+    const categoryBadgeEl = document.getElementById("categoryBadge");
+
+    const netProfitValEl = document.getElementById("netProfitVal");
+    const markupPctValEl = document.getElementById("markupPctVal");
+    const salePriceValEl = document.getElementById("salePriceVal");
+    const fullMarkupPctValEl = document.getElementById("fullMarkupPctVal");
+    const marginPctSquareEl = document.getElementById("marginPctSquare");
+
+    const bdCostEl = document.getElementById("bdCost");
+    const bdLevelBracketEl = document.getElementById("bdLevelBracket");
+    const bdMarkupValEl = document.getElementById("bdMarkupVal");
+    const bdAdsEl = document.getElementById("bdAds");
+    const bdClientPriceEl = document.getElementById("bdClientPrice");
+    const bdShowcasePriceEl = document.getElementById("bdShowcasePrice");
+
+    function formatNumber(num) {
+      return Math.round(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+    }
+
+    function formatPct(val) {
+      return val.toFixed(1).replace(".", ",") + "%";
+    }
+
+    function getCategoryInfo(cost) {
+      if (cost <= 500) return { name: "Базовий", tierClass: "tier-base" };
+      if (cost <= 1000) return { name: "Середній", tierClass: "tier-mid" };
+      if (cost <= 2000) return { name: "Преміум", tierClass: "tier-premium" };
+      return { name: "VIP", tierClass: "tier-vip" };
+    }
+
+    function applyCategoryTheme(tierClass, levelName) {
+      categoryBadgeEl.className = `badge ${tierClass}`;
+      resultCardEl.className = `result-card ${tierClass}`;
+      recommendedCaptionEl.className = `result-caption ${tierClass}`;
+      salePriceHeroEl.className = `main-price ${tierClass}`;
+      showcasePriceEl.className = `showcase-line ${tierClass}`;
+      bdLevelBracketEl.className = `level-bracket ${tierClass}`;
+      bdLevelBracketEl.textContent = `(${levelName})`;
+    }
+
+    // Правило заокруглення у межах сотні: 35–84 -> 50, 85–34 -> 99
+    function roundShowcasePrice(price) {
+      if (price <= 0) return 0;
+      const hundredBase = Math.floor(price / 100) * 100;
+      const rem = price % 100;
+
+      if (rem >= 35 && rem <= 84) {
+        return hundredBase + 50;
+      }
+      if (rem >= 85) {
+        return hundredBase + 99;
+      }
+      return Math.max(99, hundredBase - 1);
+    }
+
+    function calculate() {
+      const rawCost = parseFloat(costInput.value);
+      const cost = Number.isFinite(rawCost) && rawCost > 0 ? rawCost : 0;
+
+      if (Number.isFinite(rawCost) && rawCost > 0) {
+        costSlider.value = Math.min(10000, Math.round(rawCost));
+      } else {
+        costSlider.value = 0;
+      }
+
+      const adsEnabled = adsToggle.checked;
+      adsControls.classList.toggle("active", adsEnabled);
+
+      const rawAds = parseFloat(adsInput.value);
+      const adsAmount = adsEnabled && Number.isFinite(rawAds) && rawAds > 0 ? rawAds : 0;
+
+      const cat = getCategoryInfo(cost);
+      categoryBadgeEl.textContent = cat.name;
+      applyCategoryTheme(cat.tierClass, cat.name);
+
+      if (cost === 0) {
+        salePriceHeroEl.textContent = "0";
+        showcasePriceEl.innerHTML = "Ціна для вітрини: <strong>0</strong>";
+
+        netProfitValEl.textContent = "0";
+        netProfitValEl.className = "merged-val profit";
+        markupPctValEl.textContent = "0,0%";
+        salePriceValEl.textContent = "0";
+        fullMarkupPctValEl.textContent = "0,0%";
+        marginPctSquareEl.textContent = "0,0%";
+
+        bdCostEl.textContent = "0";
+        bdMarkupValEl.textContent = "0";
+        bdAdsEl.textContent = "0";
+        bdClientPriceEl.textContent = "0";
+        bdShowcasePriceEl.textContent = "0";
+        return;
+      }
+
+      const rate = RATE_MIN + (RATE_MAX - RATE_MIN) / (1.0 + cost / RATE_SCALE);
+      const baseProfit = Math.round(cost * rate);
+      const netProfit = baseProfit - adsAmount;
+      const salePrice = cost + baseProfit + DELIVERY;
+      const showcasePrice = roundShowcasePrice(salePrice);
+
+      const baseMarkupPct = (baseProfit / cost) * 100;
+      const totalAddedWithAds = baseProfit + DELIVERY + adsAmount;
+      const fullMarkupWithAdsPct = (totalAddedWithAds / cost) * 100;
+      const marginPct = salePrice > 0 ? (netProfit / salePrice) * 100 : 0;
+
+      salePriceHeroEl.textContent = formatNumber(salePrice);
+      showcasePriceEl.innerHTML = `Ціна для вітрини: <strong>${formatNumber(showcasePrice)}</strong>`;
+
+      netProfitValEl.textContent = formatNumber(netProfit);
+      netProfitValEl.className = netProfit < 0 ? "merged-val warn" : "merged-val profit";
+      markupPctValEl.textContent = formatPct(baseMarkupPct);
+      salePriceValEl.textContent = formatNumber(salePrice);
+      fullMarkupPctValEl.textContent = formatPct(fullMarkupWithAdsPct);
+      marginPctSquareEl.textContent = formatPct(marginPct);
+
+      bdCostEl.textContent = formatNumber(cost);
+      bdMarkupValEl.textContent = formatNumber(baseProfit);
+      bdAdsEl.textContent = formatNumber(adsAmount);
+      bdClientPriceEl.textContent = formatNumber(salePrice);
+      bdShowcasePriceEl.textContent = formatNumber(showcasePrice);
+    }
+
+    costInput.addEventListener("input", calculate);
+
+    costSlider.addEventListener("input", () => {
+      costInput.value = costSlider.value === "0" ? "" : costSlider.value;
+      calculate();
+    });
+
+    adsToggle.addEventListener("change", calculate);
+
+    adsInput.addEventListener("input", () => {
+      const v = parseFloat(adsInput.value);
+      if (Number.isFinite(v) && v >= 0) {
+        adsSlider.value = Math.min(1000, Math.round(v));
+      }
+      calculate();
+    });
+
+    adsSlider.addEventListener("input", () => {
+      adsInput.value = adsSlider.value;
+      calculate();
+    });
+
+    calculate();
+  </script>
+</body>
+</html>
